@@ -1,0 +1,140 @@
+﻿[
+  {
+    "id": 1,
+    "title": "Alrabat SE launches smart piling monitoring suite",
+    "slug": "smart-piling-monitoring-suite",
+    "category": "Innovation",
+    "date": "2024-09-18",
+    "readingTime": "4 min read",
+    "excerpt": "A new digital monitoring suite delivers real-time insights across piling and shoring operations.",
+    "heroImage": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80",
+    "bodyBlocks": [
+      {
+        "type": "paragraph",
+        "text": "Alrabat SE has rolled out a real-time monitoring suite that brings instrumentation data, rig performance, and QA documentation into a unified dashboard. The platform supports faster decision-making and transparent reporting for clients and consultants."
+      },
+      {
+        "type": "quote",
+        "text": "Our teams now spot critical trends early and keep stakeholders aligned across every shift."
+      },
+      {
+        "type": "paragraph",
+        "text": "The suite is now deployed across major projects in Dubai and will be expanded to marine and infrastructure programs in the coming quarters."
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+      }
+    ],
+    "relatedSlugs": ["safety-week-2024", "marine-expansion-award"]
+  },
+  {
+    "id": 2,
+    "title": "Safety Week 2024 celebrates zero incident milestone",
+    "slug": "safety-week-2024",
+    "category": "Safety",
+    "date": "2024-07-05",
+    "readingTime": "3 min read",
+    "excerpt": "Teams across all divisions gathered in Dubai to reinforce safety leadership and innovation.",
+    "heroImage": "https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?auto=format&fit=crop&w=1600&q=80",
+    "bodyBlocks": [
+      {
+        "type": "paragraph",
+        "text": "Safety Week 2024 brought together crews, engineers, and project managers for workshops focused on hazard prevention and process improvement."
+      },
+      {
+        "type": "quote",
+        "text": "Safety is the bond of success, and it starts with every team member on site."
+      },
+      {
+        "type": "paragraph",
+        "text": "The program highlighted new training modules and recognition for exemplary site leadership."
+      }
+    ],
+    "relatedSlugs": ["smart-piling-monitoring-suite", "equipment-fleet-upgrades"]
+  },
+  {
+    "id": 3,
+    "title": "Marine expansion award secured for 2025 waterfront works",
+    "slug": "marine-expansion-award",
+    "category": "Projects",
+    "date": "2024-06-11",
+    "readingTime": "4 min read",
+    "excerpt": "Alrabat SE awarded a major marine scope at Dubai Creek with phased jetty works.",
+    "heroImage": "https://images.unsplash.com/photo-1475090169767-40ed8d18f67d?auto=format&fit=crop&w=1600&q=80",
+    "bodyBlocks": [
+      {
+        "type": "paragraph",
+        "text": "The marine division will deliver piling, cofferdams, and scour protection for a new waterfront destination."
+      },
+      {
+        "type": "paragraph",
+        "text": "The scope includes environmental monitoring and a phased delivery plan to keep public access open."
+      }
+    ],
+    "relatedSlugs": ["smart-piling-monitoring-suite", "equipment-fleet-upgrades"]
+  },
+  {
+    "id": 4,
+    "title": "Equipment fleet upgrades boost productivity",
+    "slug": "equipment-fleet-upgrades",
+    "category": "Equipment",
+    "date": "2024-05-20",
+    "readingTime": "3 min read",
+    "excerpt": "A new wave of specialist rigs and tooling increases capacity across high-rise sites.",
+    "heroImage": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
+    "bodyBlocks": [
+      {
+        "type": "paragraph",
+        "text": "The equipment division has mobilized advanced piling rigs, cranes, and monitoring systems to improve productivity and reduce downtime."
+      },
+      {
+        "type": "quote",
+        "text": "Modern equipment enables consistent quality, faster cycles, and safer outcomes."
+      }
+    ],
+    "relatedSlugs": ["safety-week-2024", "marine-expansion-award"]
+  },
+  {
+    "id": 5,
+    "title": "Ground improvement masterclass for consultants",
+    "slug": "ground-improvement-masterclass",
+    "category": "Knowledge",
+    "date": "2024-04-08",
+    "readingTime": "5 min read",
+    "excerpt": "A technical session focused on soil improvement and settlement control for mixed-use developments.",
+    "heroImage": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80",
+    "bodyBlocks": [
+      {
+        "type": "paragraph",
+        "text": "The consulting division hosted a masterclass for industry partners, sharing insights on vibro replacement and hybrid treatment strategies."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sessions covered case studies from logistics platforms and waterfront resorts."
+      }
+    ],
+    "relatedSlugs": ["smart-piling-monitoring-suite", "equipment-fleet-upgrades"]
+  },
+  {
+    "id": 6,
+    "title": "Alrabat SE completes enabling works at industrial yard",
+    "slug": "enabling-works-industrial-yard",
+    "category": "Projects",
+    "date": "2024-03-15",
+    "readingTime": "4 min read",
+    "excerpt": "Site preparation and temporary access works delivered ahead of schedule in Al Dhannah.",
+    "heroImage": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=80",
+    "bodyBlocks": [
+      {
+        "type": "paragraph",
+        "text": "The infrastructure division completed site preparation, fencing, and access roadworks to unlock follow-on construction packages."
+      },
+      {
+        "type": "paragraph",
+        "text": "A phased approach reduced disruption and maintained safe site logistics throughout the program."
+      }
+    ],
+    "relatedSlugs": ["equipment-fleet-upgrades", "ground-improvement-masterclass"]
+  }
+]

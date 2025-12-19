@@ -1,0 +1,59 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ice text-slate-900 font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-slate-900;
+  }
+
+  p {
+    @apply text-slate-600 leading-relaxed;
+  }
+
+  a {
+    @apply text-slate-900;
+  }
+}
+
+@layer components {
+  .section-pad {
+    @apply py-16 md:py-24;
+  }
+
+  .card-shadow {
+    @apply shadow-[0_20px_60px_-40px_rgba(15,23,42,0.45)] shadow-slate-400/10;
+  }
+
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur border border-white/60;
+  }
+
+  .input-base {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 shadow-sm focus:outline-none focus:ring-2 focus:ring-orange-400/40;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-orange-200 bg-orange-50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-orange-600;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,122 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Foundations",
+    "slug": "foundations",
+    "heroImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80",
+    "summary": "High-capacity piling and shoring systems engineered for complex urban developments across the UAE.",
+    "capabilities": [
+      "Bored and CFA piling",
+      "Secant and contiguous walls",
+      "Basement shoring and retention",
+      "Load testing and verification"
+    ],
+    "keyServices": [
+      "Design-assist piling packages",
+      "Urban excavation support",
+      "Deep foundations for high-rise towers",
+      "Instrumentation and monitoring"
+    ],
+    "relatedProjectSlugs": ["marina-gateway-tower", "desert-arc-logistics-hub", "dubai-hills-villas"]
+  },
+  {
+    "id": 2,
+    "name": "Ground Improvement",
+    "slug": "ground-improvement",
+    "heroImage": "https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=1600&q=80",
+    "summary": "Integrated soil enhancement solutions combining vibro, grouting, and stabilization for resilient platforms.",
+    "capabilities": [
+      "Vibro compaction and replacement",
+      "Stone columns",
+      "Deep soil mixing",
+      "Permeation and jet grouting"
+    ],
+    "keyServices": [
+      "Ground risk assessments",
+      "Treatment design & verification",
+      "Liquefaction mitigation",
+      "Settlement control solutions"
+    ],
+    "relatedProjectSlugs": ["al-safa-resort", "blue-line-transit", "wadiharbor-logistics-park"]
+  },
+  {
+    "id": 3,
+    "name": "Infrastructure",
+    "slug": "infrastructure",
+    "heroImage": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
+    "summary": "Turnkey enabling works and heavy civil execution across roads, utilities, and site preparation.",
+    "capabilities": [
+      "Site preparation and earthworks",
+      "Roads and infrastructure development",
+      "Temporary access roads",
+      "Utility corridors"
+    ],
+    "keyServices": [
+      "Enabling works packages",
+      "Temporary works planning",
+      "Bulk excavation",
+      "Infrastructure coordination"
+    ],
+    "relatedProjectSlugs": ["al-dhannah-industrial-yard", "downtown-utility-corridor", "dubai-hills-villas"]
+  },
+  {
+    "id": 4,
+    "name": "Marine",
+    "slug": "marine",
+    "heroImage": "https://images.unsplash.com/photo-1475090169767-40ed8d18f67d?auto=format&fit=crop&w=1600&q=80",
+    "summary": "Coastal and marine foundation systems engineered for ports, waterfronts, and offshore assets.",
+    "capabilities": [
+      "Marine piling",
+      "Jetty and quay wall structures",
+      "Dewatering and cofferdams",
+      "Scour protection"
+    ],
+    "keyServices": [
+      "Marine logistics planning",
+      "Temporary marine works",
+      "Coastal protection",
+      "Environmental compliance"
+    ],
+    "relatedProjectSlugs": ["ras-al-khor-marina", "east-port-expansion", "blue-line-transit"]
+  },
+  {
+    "id": 5,
+    "name": "Equipment",
+    "slug": "equipment",
+    "heroImage": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
+    "summary": "A modern fleet of specialist rigs, cranes, and tooling for complex ground engineering work.",
+    "capabilities": [
+      "Large diameter piling rigs",
+      "Crawler cranes and vibro rigs",
+      "Instrumentation and monitoring",
+      "On-site maintenance"
+    ],
+    "keyServices": [
+      "Fleet planning and mobilization",
+      "Specialist tooling design",
+      "Plant maintenance and safety",
+      "Operator training"
+    ],
+    "relatedProjectSlugs": ["marina-gateway-tower", "east-port-expansion", "al-dhannah-industrial-yard"]
+  },
+  {
+    "id": 6,
+    "name": "Consulting",
+    "slug": "consulting",
+    "heroImage": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80",
+    "summary": "Expert advisory on ground solutions, risk mitigation, and construction planning across project lifecycles.",
+    "capabilities": [
+      "Ground risk and feasibility",
+      "Value engineering",
+      "Construction methodology",
+      "Quality assurance"
+    ],
+    "keyServices": [
+      "Design review and peer checks",
+      "Construction planning",
+      "Value engineering workshops",
+      "Performance audits"
+    ],
+    "relatedProjectSlugs": ["downtown-utility-corridor", "al-safa-resort", "blue-line-transit"]
+  }
+]

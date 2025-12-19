@@ -1,0 +1,34 @@
+﻿{
+  "categories": [
+    {
+      "name": "Developers",
+      "description": "Partnering with visionary developers to de-risk ground solutions and protect construction schedules.",
+      "typicalNeeds": [
+        "Early-stage ground risk assessments",
+        "Value engineering of foundations",
+        "Phased delivery for mixed-use assets"
+      ],
+      "exampleLogos": ["Emaar", "Nakheel", "Meraas", "Dubai Holding"]
+    },
+    {
+      "name": "Contractors",
+      "description": "Integrated piling, shoring, and enabling works to keep fast-track sites moving.",
+      "typicalNeeds": [
+        "Rapid mobilization of rigs",
+        "On-site coordination with trade packages",
+        "Quality documentation for handover"
+      ],
+      "exampleLogos": ["Besix", "Arabtec", "ASGC", "ACC"]
+    },
+    {
+      "name": "Consultants",
+      "description": "Trusted technical partner delivering verified, compliant, and transparent engineering solutions.",
+      "typicalNeeds": [
+        "Peer review of methods",
+        "Instrumentation and monitoring",
+        "Compliance reporting"
+      ],
+      "exampleLogos": ["AECOM", "WSP", "Khatib & Alami", "Atkins"]
+    }
+  ]
+}

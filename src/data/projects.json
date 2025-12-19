@@ -1,0 +1,253 @@
+﻿[
+  {
+    "id": 1,
+    "title": "Marina Gateway Tower",
+    "slug": "marina-gateway-tower",
+    "divisionSlug": "foundations",
+    "category": "Major Projects",
+    "location": "Dubai Marina, UAE",
+    "year": 2024,
+    "summary": "Deep foundation and shoring package for a landmark mixed-use tower at the Dubai Marina waterfront.",
+    "scope": [
+      "Bored piling with rock socketing",
+      "Secant wall perimeter",
+      "Load testing and QA"
+    ],
+    "challenges": [
+      "Tight waterfront access",
+      "High water table",
+      "Zero impact on adjacent assets"
+    ],
+    "solutions": [
+      "Staged rig sequencing",
+      "Real-time monitoring",
+      "Specialist dewatering plan"
+    ],
+    "tags": ["Waterfront", "High-rise", "Shoring"],
+    "heroImage": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "420",
+      "maxDepth": "38m",
+      "rigs": "6"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Blue Line Transit Hub",
+    "slug": "blue-line-transit",
+    "divisionSlug": "marine",
+    "category": "Major Projects",
+    "location": "Dubai Creek, UAE",
+    "year": 2023,
+    "summary": "Marine foundations and ground improvement for a new transit interchange and ferry berth.",
+    "scope": [
+      "Marine piling",
+      "Jetty foundations",
+      "Ground improvement"
+    ],
+    "challenges": [
+      "Tidal working windows",
+      "Live traffic management"
+    ],
+    "solutions": [
+      "Marine logistics planning",
+      "Night shift installation"
+    ],
+    "tags": ["Marine", "Transit", "Piling"],
+    "heroImage": "https://images.unsplash.com/photo-1475090169767-40ed8d18f67d?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "210",
+      "maxDepth": "28m",
+      "rigs": "4"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Al Safa Resort",
+    "slug": "al-safa-resort",
+    "divisionSlug": "ground-improvement",
+    "category": "Projects",
+    "location": "Jumeirah, UAE",
+    "year": 2024,
+    "summary": "Ground improvement and enabling works for a beachfront hospitality precinct.",
+    "scope": [
+      "Vibro replacement",
+      "Temporary access roads",
+      "Earthworks"
+    ],
+    "challenges": [
+      "Loose sand layers",
+      "Tourism schedule constraints"
+    ],
+    "solutions": [
+      "Rapid treatment sequencing",
+      "Noise mitigation planning"
+    ],
+    "tags": ["Resort", "Vibro", "Earthworks"],
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "120",
+      "maxDepth": "22m",
+      "rigs": "3"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Downtown Utility Corridor",
+    "slug": "downtown-utility-corridor",
+    "divisionSlug": "infrastructure",
+    "category": "Major Projects",
+    "location": "Downtown Dubai, UAE",
+    "year": 2022,
+    "summary": "Turnkey infrastructure corridor delivering utilities, access roads, and enabling works.",
+    "scope": [
+      "Bulk excavation",
+      "Utility corridors",
+      "Temporary access"
+    ],
+    "challenges": [
+      "Restricted working windows",
+      "Multiple stakeholder interfaces"
+    ],
+    "solutions": [
+      "Phased works program",
+      "Live coordination dashboard"
+    ],
+    "tags": ["Infrastructure", "Utilities"],
+    "heroImage": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1475090169767-40ed8d18f67d?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "90",
+      "maxDepth": "18m",
+      "rigs": "2"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Ras Al Khor Marina",
+    "slug": "ras-al-khor-marina",
+    "divisionSlug": "marine",
+    "category": "Projects",
+    "location": "Ras Al Khor, UAE",
+    "year": 2021,
+    "summary": "Marine piling and quay wall works for a new marina expansion.",
+    "scope": [
+      "Quay wall structures",
+      "Marine piling",
+      "Cofferdam works"
+    ],
+    "challenges": ["Tidal fluctuations", "Environmental approvals"],
+    "solutions": ["Eco-friendly turbidity control", "Prefabricated components"],
+    "tags": ["Marine", "Quay Wall"],
+    "heroImage": "https://images.unsplash.com/photo-1475090169767-40ed8d18f67d?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "160",
+      "maxDepth": "26m",
+      "rigs": "3"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Wadi Harbor Logistics Park",
+    "slug": "wadiharbor-logistics-park",
+    "divisionSlug": "ground-improvement",
+    "category": "Projects",
+    "location": "Jebel Ali, UAE",
+    "year": 2023,
+    "summary": "Ground treatment and soil stabilization for heavy-duty logistics platforms.",
+    "scope": [
+      "Stone columns",
+      "Dynamic compaction",
+      "Settlement monitoring"
+    ],
+    "challenges": ["Soft marine deposits", "Heavy load requirements"],
+    "solutions": ["Hybrid improvement solution", "Digital monitoring"],
+    "tags": ["Logistics", "Soil Improvement"],
+    "heroImage": "https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "0",
+      "maxDepth": "15m",
+      "rigs": "2"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Desert Arc Logistics Hub",
+    "slug": "desert-arc-logistics-hub",
+    "divisionSlug": "foundations",
+    "category": "Major Projects",
+    "location": "Dubai South, UAE",
+    "year": 2022,
+    "summary": "Large diameter piling and shoring for a logistics and cold storage campus.",
+    "scope": [
+      "Bored piles",
+      "Basement shoring",
+      "Load testing"
+    ],
+    "challenges": ["Fast-track schedule", "Thermal load considerations"],
+    "solutions": ["Parallel rig deployment", "Optimized pile design"],
+    "tags": ["Logistics", "Piling"],
+    "heroImage": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "360",
+      "maxDepth": "30m",
+      "rigs": "5"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Al Dhannah Industrial Yard",
+    "slug": "al-dhannah-industrial-yard",
+    "divisionSlug": "infrastructure",
+    "category": "Projects",
+    "location": "Al Dhannah, UAE",
+    "year": 2021,
+    "summary": "Enabling works and roads package for a new industrial yard.",
+    "scope": [
+      "Site preparation",
+      "Earthworks and grading",
+      "Temporary access roads"
+    ],
+    "challenges": ["Remote logistics", "Extreme heat conditions"],
+    "solutions": ["On-site batching", "Shift-based planning"],
+    "tags": ["Enabling Works", "Infrastructure"],
+    "heroImage": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "metrics": {
+      "pileCount": "0",
+      "maxDepth": "10m",
+      "rigs": "2"
+    }
+  }
+]
